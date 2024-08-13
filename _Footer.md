@@ -1,1 +1,1 @@
-[The AOC framework](https://aoc-dev.io)
+[The AOC framework web site](https://aoc-dev.io)
